@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+title: FastSPM
+message: "If you use FastSPM (fast-spm-fmri) in your research, please cite this software and the upstream SPM 26.10.01 release."
+type: software
+version: 0.1.0
+date-released: 2026-12-19
+license: GPL-3.0-or-later
+repository-code: "https://github.com/ayakacxy/fastspm"
+url: "https://github.com/ayakacxy/fastspm"
+authors:
+  - name: "ayakacxy"
+    website: "https://ayakacxy.github.io/"
+abstract: >-
+  FastSPM (fast-spm-fmri) is a standalone Python implementation of SPM 26.10.01
+  volumetric fMRI preprocessing, susceptibility distortion correction, automated
+  offline quality control, resting-state analysis, and first-/second-level
+  statistical modeling using NumPy, Numba, NiBabel, and optional native kernels.
+keywords:
+  - fMRI
+  - neuroimaging
+  - SPM
+  - BIDS
+  - GLM
+  - resting-state
+  - Python
+references:
+  - type: software
+    title: "SPM (Statistical Parametric Mapping)"
+    version: "26.10.01"
+    authors:
+      - name: "Wellcome Centre for Human Neuroimaging"
+    url: "https://github.com/spm/spm/tree/26.10.01"
+  - type: article
+    title: "Unified segmentation"
+    authors:
+      - family-names: "Ashburner"
+        given-names: "John"
+      - family-names: "Friston"
+        given-names: "Karl J."
+    journal: "NeuroImage"
+    year: 2005
+    volume: 26
+    issue: 3
+    start: 839
+    end: 851
+    doi: "10.1016/j.neuroimage.2005.02.018"

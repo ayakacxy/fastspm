@@ -1,0 +1,61 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fast-spm-fmri"
+version = "0.1.0"
+description = "Fast standalone Python implementation of SPM 26.10.01 volumetric fMRI preprocessing, distortion correction, resting-state analysis, and statistical modeling"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "ayakacxy" }]
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE", "NOTICE.md"]
+keywords = [
+    "fmri",
+    "neuroimaging",
+    "spm",
+    "nifti",
+    "bids",
+    "glm",
+    "resting-state",
+    "numba",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = [
+    "numpy>=1.26",
+    "numba>=0.64",
+    "nibabel>=5.2",
+]
+
+[project.urls]
+Homepage = "https://github.com/ayakacxy/fastspm"
+Repository = "https://github.com/ayakacxy/fastspm"
+Issues = "https://github.com/ayakacxy/fastspm/issues"
+Changelog = "https://github.com/ayakacxy/fastspm/blob/main/CHANGELOG.md"
+
+[project.scripts]
+fastspm = "fast_spm_fmri.cli:main"
+fast-spm-fmri = "fast_spm_fmri.cli:main"
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+fast_spm_fmri = ["kernels/*.c", "templates/*.nii.gz"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

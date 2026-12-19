@@ -1,0 +1,13 @@
+include LICENSE NOTICE.md README.md README.zh-CN.md CHANGELOG.md CITATION.cff SECURITY.md ROADMAP.md pyproject.toml
+recursive-include src/fast_spm_fmri *.py *.c *.nii.gz
+recursive-include tests *.py
+include tools/build_native.py
+include tools/visualization/generate_docs_figures.py
+prune .work
+prune data
+prune spm
+prune dist
+prune build
+prune tools/reference
+prune tools/benchmarks
+global-exclude *.pyc *.pyo *.nbc *.nbi *.dylib *.so *.dll .DS_Store AGENTS.md
