@@ -17,6 +17,7 @@ This document summarizes the current capabilities of **FastSPM** (`fast-spm-fmri
 
 ## Planned Extensions
 
+- [ ] **Native desktop GUI**: provide a lightweight, ready-to-use native desktop application (e.g., PySide6 / Qt as an optional extra, without a web/Electron frontend stack) covering BIDS/NIfTI drag-and-drop, workflow configuration, live progress and logs, interactive orthogonal slice & QC/statistics viewers, and reproducible CLI/JSON export.
 - [ ] **Joint motion and distortion estimation (Realign & Unwarp)**: estimate motion-dependent susceptibility field derivatives alongside rigid realignment.
 - [ ] **Multi-channel segmentation and multi-echo BOLD**: support `T1w + T2w / FLAIR` Unified Segmentation and optimal-combination multi-echo EPI weighting.
 - [ ] **Task GLM extensions**: parametric modulation and psychophysiological interaction (PPI / gPPI).
